@@ -1,0 +1,6 @@
+sieve-item-chance: 20.0
+
+recipe-tracker:
+  # Set false when an existing scoreboard plugin will display the placeholders.
+  # SimpleUtils never replaces another plugin's custom scoreboard/sidebar.
+  sidebar: false

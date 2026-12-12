@@ -1,0 +1,25 @@
+# Merge into plugins/SimpleScore/scoreboards.yml (SimpleScore 4.3.1).
+# Put sfRecipe before your normal fallback board in config.yml's worlds lists.
+sfRecipe:
+  titles: '&a&lRecipe Tracker'
+  conditions: [ 'sfRecipeActive' ]
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  scores:
+    14: '&f%simpleutils_recipe_name% &7x%simpleutils_recipe_output_amount%'
+    13: '&7Machine: &e%simpleutils_recipe_machine%'
+    12: '&7Ingredients:'
+    11: '&f%simpleutils_recipe_ingredient_1%'
+    10: '&f%simpleutils_recipe_ingredient_2%'
+    9: '&f%simpleutils_recipe_ingredient_3%'
+    8: '&f%simpleutils_recipe_ingredient_4%'
+    7: '&f%simpleutils_recipe_ingredient_5%'
+    6: '&f%simpleutils_recipe_ingredient_6%'
+    5: '&f%simpleutils_recipe_ingredient_7%'
+    4: '&f%simpleutils_recipe_ingredient_8%'
+    3: '&f%simpleutils_recipe_ingredient_9%'
+    2:
+      - conditions: [ 'sfRecipeReady' ]
+        text: '&aIngredients ready'
+      - text: '&eCollect missing ingredients'
+    1: '&7/sfrecipe stop'

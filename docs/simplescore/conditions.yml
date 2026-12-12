@@ -1,0 +1,9 @@
+# Merge into plugins/SimpleScore/conditions.yml.
+sfRecipeActive:
+  type: Equals
+  input: '%simpleutils_recipe_active%'
+  value: 'true'
+sfRecipeReady:
+  type: Equals
+  input: '%simpleutils_recipe_ready%'
+  value: 'true'
